@@ -1,0 +1,12 @@
+code: "our_requisites"
+name: "Отправка реквизитов ИП"
+description: "Клиент запрашивает реквизиты или документы компании"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Мы — ИП, у нас есть следующие документы: карточка ИП Шокуров Д.А., уведомление о постановке на учёт. Высылаем в приложении.
+variables:
+  - sender_name
+  - original_subject

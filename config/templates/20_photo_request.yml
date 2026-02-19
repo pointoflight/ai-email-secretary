@@ -1,0 +1,12 @@
+code: "photo_request"
+name: "Фото товара перед отгрузкой"
+description: "Клиент просит фото конкретного товара или серийного номера"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Да, запросим фото у производителя перед отгрузкой. Направим сразу после получения.
+variables:
+  - sender_name
+  - original_subject

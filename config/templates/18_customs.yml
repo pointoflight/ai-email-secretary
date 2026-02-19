@@ -1,0 +1,12 @@
+code: "customs"
+name: "Таможенное оформление"
+description: "Клиент спрашивает про таможню, растаможку, документы на импорт"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Мы берём на себя полный цикл импорта: подготовку документов, оплату пошлин и таможенную очистку. Вы получаете товар в РФ уже со всеми закрывающими документами.
+variables:
+  - sender_name
+  - original_subject

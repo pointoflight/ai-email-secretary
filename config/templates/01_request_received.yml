@@ -1,0 +1,12 @@
+code: "request_received"
+name: "Подтверждение получения запроса"
+description: "Новый запрос от клиента, все данные есть"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Запрос получен и отправлен в работу.
+variables:
+  - sender_name
+  - original_subject

@@ -1,0 +1,12 @@
+code: "tender"
+name: "Тендеры 44-ФЗ / 223-ФЗ / коммерческие"
+description: "Клиент упоминает тендер, закупку, площадку, госзакупки"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Да, мы регулярно работаем с тендерами по 44-ФЗ, 223-ФЗ и коммерческими закупками. Для оценки возможности участия пришлите номер закупки или ссылку на извещение.
+variables:
+  - sender_name
+  - original_subject

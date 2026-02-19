@@ -1,0 +1,15 @@
+code: "polite_decline"
+name: "Вежливый отказ (услуги вне профиля)"
+description: "Клиент просит услуги, которые компания не оказывает (ремонт, ГСМ, дефектовка и т.п.)"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Спасибо за обращение. Мы специализируемся на поиске и поставке промышленного оборудования и запчастей. {declined_service} не входит в наш профиль услуг.
+
+  По запчастям/оборудованию — если есть конкретные позиции с артикулами, можем проработать.
+variables:
+  - sender_name
+  - original_subject
+  - declined_service

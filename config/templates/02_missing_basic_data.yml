@@ -1,0 +1,14 @@
+code: "missing_basic_data"
+name: "Запрос недостающих базовых данных"
+description: "Запрос от клиента, но недостаточно данных для работы — нет модели, артикула, производителя или количества"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для подготовки предложения просим уточнить:
+  {missing_fields}
+variables:
+  - sender_name
+  - original_subject
+  - missing_fields

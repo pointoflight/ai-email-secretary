@@ -1,0 +1,12 @@
+code: "unclassified"
+name: "Нейтральное / неклассифицированное письмо"
+description: "Письмо не содержит явного запроса"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Получили ваше сообщение. Если у вас есть запрос — укажите его, и мы передадим ответственным коллегам.
+variables:
+  - sender_name
+  - original_subject

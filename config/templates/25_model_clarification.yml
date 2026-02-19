@@ -1,0 +1,12 @@
+code: "model_clarification"
+name: "Уточнение конкретной модели"
+description: "Клиент указал неполное название или серию оборудования"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для подготовки предложения просим уточнить точную модель оборудования (или приложить фото шильдика).
+variables:
+  - sender_name
+  - original_subject

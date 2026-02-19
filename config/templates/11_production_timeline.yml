@@ -1,0 +1,12 @@
+code: "production_timeline"
+name: "Сроки производства"
+description: "Клиент спрашивает о сроках производства"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для уточнения сроков производства направим запрос поставщику. Сообщим, как только получим ответ.
+variables:
+  - sender_name
+  - original_subject

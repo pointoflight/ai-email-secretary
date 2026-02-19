@@ -1,0 +1,13 @@
+code: "wrong_nameplate"
+name: "Просьба прислать фото правильного шильдика"
+description: "Клиент прислал фото не того шильдика — нужен шильдик основного агрегата"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Получил фото. На нём данные {wrong_item_type}. Чтобы подобрать запчасть точно, сделайте, пожалуйста, фото основного шильдика самого агрегата (двигателя / станка).
+variables:
+  - sender_name
+  - original_subject
+  - wrong_item_type

@@ -1,0 +1,12 @@
+code: "payment_received"
+name: "Уведомление об оплате"
+description: "Клиент сообщает, что произвёл оплату"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Информация об оплате передана в бухгалтерию для сверки. Сообщим о результате проверки.
+variables:
+  - sender_name
+  - original_subject

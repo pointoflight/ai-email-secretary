@@ -1,0 +1,15 @@
+code: "cnc_pricelist"
+name: "Запрос прайс-листа на ЧПУ"
+description: "Клиент просит прайс-лист на станки с ЧПУ"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для корректного подбора оборудования уточните:
+  - модель/тип станка
+  - требуемые технические характеристики
+  - планируемый объём закупки
+variables:
+  - sender_name
+  - original_subject

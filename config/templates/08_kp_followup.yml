@@ -1,0 +1,13 @@
+code: "kp_followup"
+name: "Follow-up по КП"
+description: "КП отправлено ранее, прошло время, нет ответа от клиента"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Есть ли какая-то обратная связь по КП на {items_description}?
+variables:
+  - sender_name
+  - original_subject
+  - items_description

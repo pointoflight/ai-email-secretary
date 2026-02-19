@@ -1,0 +1,12 @@
+code: "invoice_request_no_kp"
+name: "Клиент просит счёт, но КП от производителя ещё нет"
+description: "Клиент просит выставить счёт, но цена не согласована, нет КП от производителя"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для выставления счёта нам необходимо сначала получить коммерческое предложение от производителя. После получения КП направим его вам для согласования и выставим счёт.
+variables:
+  - sender_name
+  - original_subject

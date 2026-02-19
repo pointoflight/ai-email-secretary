@@ -1,0 +1,12 @@
+code: "warranty"
+name: "Гарантия"
+description: "Клиент спрашивает про гарантию на оборудование"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Гарантия предоставляется производителем. Срок зависит от типа оборудования. Условия гарантии уточним для конкретного товара после получения запроса.
+variables:
+  - sender_name
+  - original_subject

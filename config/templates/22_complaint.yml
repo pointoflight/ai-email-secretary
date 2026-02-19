@@ -1,0 +1,12 @@
+code: "complaint"
+name: "Претензия / рекламация"
+description: "Клиент сообщает о браке, проблеме, претензии, рекламации"
+escalation_level: 3
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Ваше обращение получено и передано руководству для рассмотрения. Мы свяжемся с вами в ближайшее время.
+variables:
+  - sender_name
+  - original_subject

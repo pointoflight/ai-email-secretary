@@ -1,0 +1,15 @@
+code: "analog_request"
+name: "Запрос аналогов"
+description: "Клиент спрашивает про аналоги запчастей или оборудования"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Да, можем предложить аналог. Для подбора просим направить:
+  - фото шильды (обязательно)
+  - количество
+  - чертежи (если есть)
+variables:
+  - sender_name
+  - original_subject

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+venv/
+storage/
+*.eml
+node_modules/
+dashboard/frontend/dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store

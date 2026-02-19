@@ -1,0 +1,13 @@
+code: "kp_sent"
+name: "Отправка готового КП / документа"
+description: "КП, счёт или акт сверки готов и приложен к письму"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Высылаю коммерческое предложение на {items_description}.
+variables:
+  - sender_name
+  - original_subject
+  - items_description

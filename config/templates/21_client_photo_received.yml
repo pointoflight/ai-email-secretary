@@ -1,0 +1,12 @@
+code: "client_photo_received"
+name: "Получение фото от клиента"
+description: "Клиент прислал фотографию детали, шильдика или оборудования"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Фотография получена. Направили инженерам для подбора. Сообщим варианты после анализа.
+variables:
+  - sender_name
+  - original_subject

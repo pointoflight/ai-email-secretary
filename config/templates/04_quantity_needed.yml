@@ -1,0 +1,12 @@
+code: "quantity_needed"
+name: "Уточнение количества"
+description: "Клиент не указал количество"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Сколько шт нужно?
+variables:
+  - sender_name
+  - original_subject

@@ -1,0 +1,16 @@
+code: "missing_technical_data"
+name: "Запрос недостающих технических данных"
+description: "Невозможно идентифицировать деталь — нужны фото шильдика, серийный номер, документация"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Для корректной идентификации просим направить:
+  - фото шильдика
+  - серийный номер
+  - фото детали крупным планом
+  - документацию (если есть)
+variables:
+  - sender_name
+  - original_subject

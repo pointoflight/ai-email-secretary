@@ -1,0 +1,12 @@
+code: "order_status"
+name: "Запрос статуса заказа"
+description: "Клиент спрашивает, где его заказ"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Запрос статуса передан в отдел логистики. Сообщим информацию после получения данных от службы доставки.
+variables:
+  - sender_name
+  - original_subject

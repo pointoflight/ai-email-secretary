@@ -1,0 +1,12 @@
+code: "photo_control"
+name: "Фотоконтроль перед отгрузкой"
+description: "Клиент спрашивает про проверку товара перед отправкой"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Перед отгрузкой из Китая мы проводим обязательный фотоконтроль: фиксируем состояние товара, серийные номера и шильдики. Отгрузка происходит только после вашего подтверждения фотоотчёта.
+variables:
+  - sender_name
+  - original_subject

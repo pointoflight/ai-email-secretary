@@ -1,0 +1,12 @@
+code: "manufacturer_delay"
+name: "Задержка (ожидание ответа от производителя)"
+description: "Производитель не отвечает, клиент спрашивает о статусе"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Информация находится на уточнении у производителя. Как только получим ответ — сразу направим вам.
+variables:
+  - sender_name
+  - original_subject

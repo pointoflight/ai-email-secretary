@@ -1,0 +1,15 @@
+code: "contact_info"
+name: "Контакты компании"
+description: "Клиент спрашивает, как связаться с компанией"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Email: zakaz@spare24.ru
+  Телефон: +7 (812) 240-91-90
+  Моб./WhatsApp/Telegram: +7 (911) 002-54-56
+  Сайт: spare24.ru
+variables:
+  - sender_name
+  - original_subject

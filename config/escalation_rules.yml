@@ -1,0 +1,38 @@
+# Escalation override rules for AI-Secretary «КУПОЛ».
+# These are applied AFTER LLM classification and can only escalate UP (never down).
+
+overrides:
+  # Language-based: Chinese emails always go to manager
+  - condition: "language == 'zh'"
+    set_level: 3
+    reason: "Email in Chinese — requires manager"
+
+  # Complaint / claim / return — always Level 3
+  - condition: "request_type in ('complaint', 'claim', 'return_request')"
+    set_level: 3
+    reason: "Complaint or claim — requires manager"
+
+  # Price / commercial decisions — at least Level 2 (notify manager)
+  - condition: "request_type in ('price_negotiation', 'discount_request', 'payment_terms')"
+    set_level: 2
+    reason: "Commercial decision — notify manager"
+
+  # Low confidence — bump one level
+  - condition: "confidence < confidence_threshold"
+    action: "escalate_one"
+    reason: "Low AI confidence — escalating"
+
+# Keywords in email body that force Level 3 regardless of classification
+force_level3_keywords:
+  - "претензия"
+  - "рекламация"
+  - "жалоба"
+  - "возврат"
+  - "брак"
+  - "некачественн"
+  - "повреждён"
+  - "повреждение"
+  - "штраф"
+  - "неустойка"
+  - "суд"
+  - "арбитраж"

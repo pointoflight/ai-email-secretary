@@ -1,0 +1,12 @@
+code: "availability_check"
+name: "Запрос о наличии"
+description: "Клиент спрашивает, есть ли товар в наличии"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Уточним наличие у производителя и сообщим.
+variables:
+  - sender_name
+  - original_subject

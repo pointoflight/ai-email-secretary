@@ -1,0 +1,12 @@
+code: "invoice_request_confirmed"
+name: "Клиент просит счёт (заказ подтверждён)"
+description: "Клиент подтвердил заказ и просит выставить счёт"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Запрос на выставление счёта передан в бухгалтерию. Счёт будет подготовлен после подтверждения заказа.
+variables:
+  - sender_name
+  - original_subject

@@ -1,0 +1,12 @@
+code: "price_renegotiation"
+name: "Запрос на пересмотр условий / цены"
+description: "Клиент просит скидку, другие условия, торгуется"
+escalation_level: 2
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Запрос на пересмотр условий передан руководству. Рассмотрим возможность и сообщим решение.
+variables:
+  - sender_name
+  - original_subject

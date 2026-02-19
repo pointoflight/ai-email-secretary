@@ -1,0 +1,12 @@
+code: "regional_delivery"
+name: "Доставка в регионы"
+description: "Клиент спрашивает про доставку по России"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Осуществляем доставку по всей территории России. Стандартный срок доставки из Китая — 4–5 недель с момента готовности на заводе. Точную стоимость рассчитаем после формирования заказа.
+variables:
+  - sender_name
+  - original_subject

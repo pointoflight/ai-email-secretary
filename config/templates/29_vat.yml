@@ -1,0 +1,12 @@
+code: "vat"
+name: "НДС"
+description: "Клиент спрашивает про НДС"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Наша компания работает на УСН (без НДС). Это позволяет оптимизировать стоимость оборудования и предлагать конкурентные цены.
+variables:
+  - sender_name
+  - original_subject

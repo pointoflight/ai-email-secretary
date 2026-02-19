@@ -1,0 +1,12 @@
+code: "company_services"
+name: "Услуги компании (общий вопрос)"
+description: "Клиент спрашивает чем компания занимается"
+escalation_level: 1
+subject_template: "Re: {original_subject}"
+body_template: |
+  Добрый день, {sender_name}.
+
+  Поставляем промышленное оборудование и запчасти. Специализируемся на прямых поставках из Китая и поиске аналогов снятых с производства брендов. Работаем по заявке, расчёты в рублях.
+variables:
+  - sender_name
+  - original_subject
